@@ -3,7 +3,5 @@ __pycache__/
 .ipynb_checkpoints/
 .vscode/
 .DS_Store
-
-# artefak model (hapus baris ini kalau mau ikut dipush & ukurannya kecil)
 model/*.pkl
 model/*.keras
